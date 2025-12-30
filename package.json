@@ -9,6 +9,16 @@
     "start": "react-native start",
     "test": "jest"
   },
+  "codegenConfig": {
+    "name": "AppSpec",
+    "type": "components",
+    "jsSrcsDir": "specs",
+    "ios": {
+      "componentProvider": {
+        "CustomCalendar": "RCTFSCalendar"
+      }
+    }
+  },
   "dependencies": {
     "react": "19.1.1",
     "react-native": "0.82.1",
